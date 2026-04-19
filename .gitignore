@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.log
+# local env files
+.env
+.env.*
+.github/copilot-instructions.md
+
+# IDE files
+.vscode/
+.idea/
+
+# coverage output
+.coverage
+htmlcov/
+
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
