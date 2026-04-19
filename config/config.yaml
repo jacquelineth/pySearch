@@ -1,0 +1,20 @@
+archives:
+  extensions:
+    - zip
+    - jar
+    - war
+    - ear
+    - rar
+    - pak
+    - ods
+    - odp
+    - odg
+    - odt
+
+ui:
+  history_size: 10
+  result_renderer: table
+
+logging:
+  level: INFO
+  file: pysearch.log
